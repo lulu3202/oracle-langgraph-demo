@@ -244,17 +244,13 @@ When you submit a query, the app will:
 - 📚 RAG: "What is Oracle Database?", "What are the key features?"
 
 
-### **Test LangSmith Tracing**
+#### View Tracing in LangSmith
 
 ```bash
 # Open LangSmith in your browser
 open https://smith.langchain.com
 ```
 
-1. Navigate to your project (name from `.env`)
-2. ✅ Verify: You see traces for your queries
-3. ✅ Verify: Each trace shows the LLM router decision
-4. ✅ Verify: Traces show the agent execution (RAG or SQL)
 
 ```
 
