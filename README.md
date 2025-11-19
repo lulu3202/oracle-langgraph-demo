@@ -6,14 +6,14 @@
 
 An MVP demo built using **LangGraph** that intelligently orchestrates between **Retrieval-Augmented Generation (RAG)** and **Oracle SQL** paths based on user queries. The application uses an LLM-based router (OpenAI GPT-4o-mini) for query routing and includes full **LangSmith tracing** for observability.
 
-## 🎯 Features
+## Features
 
-- **🤖 LLM-Based Router**: Uses OpenAI GPT-4o-mini to intelligently classify and route queries
-- **📚 RAG Path**: Returns relevant snippets from a local knowledge base using sentence-transformers embeddings and cosine similarity search
-- **🗄️ SQL Path**: Executes SQL queries against an Oracle database (via SQLcl MCP) and returns results from the `support_tickets` table
-- **📊 LangSmith Tracing**: Full observability of all agent decisions and actions
-- **🎨 Streamlit UI**: Interactive web interface for testing queries
-- **🧪 Unit & Integration Tests**: Comprehensive test coverage
+- **LLM-Based Router**: Uses OpenAI GPT-4o-mini to intelligently classify and route queries
+- **RAG Path**: Returns relevant snippets from a local knowledge base using sentence-transformers embeddings and cosine similarity search
+- **SQL Path**: Executes SQL queries against an Oracle database (via SQLcl MCP) and returns results from the `support_tickets` table
+- **LangSmith Tracing**: Full observability of all agent decisions and actions
+- **Streamlit UI**: Interactive web interface for testing queries
+
 
 ## Project Structure
 
@@ -121,11 +121,7 @@ docker logs -f oracle26ai
 ```
 
 **Important Notes:**
-- ⚠️ **Replace `YOUR_PASSWORD`** with a password of your choice
-- 💡 For quick demos, you can use a simple password like `DemoPass123`
-- 🔒 **Never use simple passwords in production environments**
-- 📝 **Remember this password** - you'll need it in the next steps
-- Press `Ctrl+C` to stop following the logs once the database is ready
+- **Replace `YOUR_PASSWORD`** with a password of your choice
 
 ### Step 4: Create the Support Tickets Table
 
@@ -197,9 +193,8 @@ LANGSMITH_PROJECT=oracle-langgraph-demo
 
 ### Step 6: Verify SQLcl Configuration
 
-Ensure SQLcl is accessible. You have two options:
-
-**Option A: Add SQLcl to your PATH** (recommended)
+Ensure SQLcl is accessible. 
+ Add SQLcl to your PATH** 
 
 ```bash
 # Add to your shell profile (~/.zshrc or ~/.bashrc)
@@ -209,11 +204,6 @@ export PATH="/path/to/sqlcl/bin:$PATH"
 source ~/.zshrc  # or ~/.bashrc
 ```
 
-**Option B: Update the .env file with the full path**
-
-```env
-SQLCL_PATH=/path/to/sqlcl/bin/sql
-```
 
 ## 🎮 Running the Application
 
